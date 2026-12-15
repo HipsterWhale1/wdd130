@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WDD 130 | Portal Page</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <header>
+        <div class="logo-box">
+            <a href="index.html">
+                <img src="portfolio_website/logo.jpg" alt="Developer terminal and stylus logo">
+            </a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="rafting/index.html" target="_blank" rel="noopener noreferrer">WWR</a></li>
+                <li><a href="ice.html">ICE</a></li>
+                <li><a href="aboutme.html">About Me</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="featured-project">
+            <h1>White Water Rafting (WWR)</h1>
+            <img src="rafting/images/rapids.jpg" alt="White water rafting river rapids preview">
+            <h2>Description of Project</h2>
+            <p>
+                My flagship multi-page website for WDD 130, designed around an outdoor white water rafting adventure company. Built from an initial site plan and wireframe, this project brings together structured HTML layouts, custom branding, and responsive CSS styling.
+            </p>
+        </section>
+        <div class="content-grid">
+            <div class="primary-column">
+                <section class="project-attributes">
+                    <h3>Attributes of Project</h3>
+                    <p>
+                        Key technical and design elements implemented across the White Water Rafting site and this course portal:
+                    </p>
+                    <ul>
+                        <li>Semantic HTML5 structure using header, nav, main, section, and footer</li>
+                        <li>CSS Grid layout with custom color variables (#144661, #02becf, and #ece79c)</li>
+                        <li>
+                        <a href="rafting/index.html" target="_blank" rel="noopener noreferrer">Live WWR Homepage</a> and 
+                        <a href="rafting/site-plan-rafting.html" target="_blank" rel="noopener noreferrer">WWR Site Plan</a>
+                    </li>
+                    </ul>
+                </section>
+                <section class="other-examples">
+                    <h4>Other Examples</h4>
+                    <div class="example-cards">
+                        <article class="example-card">
+                            <h5>White Water Rafting</h5>
+                            <p>Complete outdoor adventure website featuring river, camping, and rapids showcases.</p>
+                            <a href="rafting/index.html" target="_blank" rel="noopener noreferrer">Open WWR Site</a>
+                        </article>
+                        <article class="example-card">
+                            <h5>ICE Challenges Hub</h5>
+                            <p>Collection of in-class coding exercises from Week 1 through Week 8.</p>
+                            <a href="ice.html">View All ICEs</a>
+                        </article>
+                        <article class="example-card">
+                            <h5>Portal Wireframe</h5>
+                            <p>Initial layout blueprint, color palette, and font pairings for this portfolio.</p>
+                            <a href="portfolio_website/wireframe.pdf" target="_blank">Open Wireframe PDF</a>
+                        </article>
+                        <article class="example-card">
+                            <h5>About Me</h5>
+                            <p>Personal background, web development goals, and class reflection.</p>
+                            <a href="aboutme.html">Read About Me</a>
+                        </article>
+                    </div>
+                    <div class="project-schedule-bar">
+                        <h6>Course Milestone Tracker</h6>
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Milestone</th>
+                                    <th>Focus Area</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Progress Check 100</td>
+                                    <td>Wireframe, Logo, Colors &amp; Fonts</td>
+                                    <td>Completed</td>
+                                </tr>
+                                <tr>
+                                    <td>Progress Check 200</td>
+                                    <td>Semantic HTML Structure</td>
+                                    <td>Completed</td>
+                                </tr>
+                                <tr>
+                                    <td>Progress Check 300</td>
+                                    <td>CSS Grid &amp; Visual Styling</td>
+                                    <td>In Progress</td>
+                                </tr>
+                                <tr>
+                                    <td>Progress Completed</td>
+                                    <td>ICE Hub, About Me &amp; Final Polish</td>
+                                    <td>Next Up</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+            </div>
+            <aside class="sidebar-panel">
+                <h4>Quick Contact</h4>
+                <p>Have feedback on a project? Send a quick message below.</p>
+                <form action="#" method="post">
+                    <label for="visitor-name">Name:</label>
+                    <input type="text" id="visitor-name" name="visitor-name" placeholder="Your name" required>
+
+                    <label for="visitor-email">Email:</label>
+                    <input type="email" id="visitor-email" name="visitor-email" placeholder="you@example.com" required>
+
+                    <label for="visitor-note">Message:</label>
+                    <textarea id="visitor-note" name="visitor-note" rows="4" placeholder="Project feedback..."></textarea>
+                    <button type="submit">Send</button>
+                </form>
+            </aside>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2026 Matthew | WDD 130 Portal Page</p>
+    </footer>
+</body>
+</html>
